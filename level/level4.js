@@ -2,6 +2,7 @@ if (typeof levelsData === 'undefined') var levelsData = {};
 const audioPart1_04 = "audio/4/1.mp3";
 const audioPart2_04= "audio/4/2.mp3";
 const audioPart3_04= "audio/4/3.mp3";
+const audioPart1_5 = "audio/5/1.mp3";
 
 if (typeof levelsData === "undefined") var levelsData = {};
 levelsData["4"] = {
@@ -155,6 +156,12 @@ A: [
 { qNum: 13, tag: "P3", partName: "Part 3 - Work and Jobs", audioSrc: audioPart3_04, speaker: "13", startTime: 46, endTime: 65, question: "13. Which question is Speaker 3 answering?", options: ["A) Do you work with other people?", "B) What do you do?", "C) Where do you work?", "D) Do you like your work?"], correct: 0},
 { qNum: 14, tag: "P3", partName: "Part 3 - Work and Jobs", audioSrc: audioPart3_04, speaker: "14", startTime: 67, endTime: 90, question: "14. Which question is Speaker 4 answering?", options: ["A) What do you do?", "B) Do you work on weekends?", "C) Where do you work?", "D) Do you like your work?"], correct: 2},
 { qNum: 15, tag: "P3", partName: "Part 3 - Work and Jobs", audioSrc: audioPart3_04, speaker: "15", startTime: 91, endTime: 122, question: "15. Which question is Speaker 5 answering?", options: ["A) What do you do?", "B) Do you work on weekends?", "C) Where do you work?", "D) Do you work with other people?"], correct: 1},
+{"qNum": 16, "tag": "P1", "partName": "Part 4 - Daily Life (نموذج A) - File4", "audioSrc": audioPart1_5, "speaker": "1", "startTime": 4, "endTime": 30, "question": "16. Where does Kelly usually have breakfast?", "options": ["A) in a café", "B) at work", "C) at home", "D) on the train"], "correct": 1},
+  {"qNum": 17, "tag": "P1", "partName": "Part 4 - Daily Life (نموذج A) - File4", "audioSrc": audioPart1_5, "speaker": "2", "startTime": 31, "endTime": 53, "question": "17. What does Pete do when he arrives home?", "options": ["A) make dinner", "B) take a shower", "C) read a book", "D) go shopping"], "correct": 1},
+  {"qNum": 18, "tag": "P1", "partName": "Part 4 - Daily Life (نموذج A) - File4", "audioSrc": audioPart1_5, "speaker": "3", "startTime": 54, "endTime": 80, "question": "18. How often does John's parents see their son?", "options": ["A) every four weeks", "B) three times a year", "C) once a week", "D) every day"], "correct": 1},
+  {"qNum": 19, "tag": "P1", "partName": "Part 4 - Daily Life (نموذج A) - File4", "audioSrc": audioPart1_5, "speaker": "4", "startTime": 81, "endTime": 109, "question": "19. What does Jill do on Saturday afternoon?", "options": ["A) go to the movies", "B) go shopping", "C) meet her boyfriend", "D) go out with her friends"], "correct": 1},
+  {"qNum": 20, "tag": "P1", "partName": "Part 4 - Daily Life (نموذج A) - File4", "audioSrc": audioPart1_5, "speaker": "5", "startTime": 110, "endTime": 144, "question": "20. What time does Phil usually get up on Saturdays?", "options": ["A) 8 a.m.", "B) 6 a.m.", "C) 9 a.m.", "D) 7 a.m."], "correct": 2},
+
 ]
 
 
