@@ -113,7 +113,7 @@ reading: [
 { tag: "U3_G", qNum: 19, question: "19 I'm not sure if I'll ________ a letter from him or not.", options: ["A) have", "B) receive", "C) buy", "D) bring"], correct: 1, exp: "get a letter = receive a letter يعني هتجيلي رسالة." },
 
 // ===== Unit 3 - Vocab - randomized =====
-{ tag: "U3_V", qNum: 1, question: "01 When we went to Spain, Eric spent the whole time in our hotel room.", options: ["A) whole", "B) most", "C) full", "D) all"], correct: 0, exp: "whole time يعني طول الوقت." },
+{ tag: "U3_V", qNum: 1, question: "01 When we went to Spain, Eric spent the ________ time in our hotel room.", options: ["A) whole", "B) most", "C) full", "D) all"], correct: 0, exp: "whole time يعني طول الوقت." },
 { tag: "U3_V", qNum: 2, question: "02 I hope my cousin can get her act ________. Right now, she's got a lot of problems.", options: ["A) off", "B) on", "C) out", "D) together"], correct: 3, exp: "get her act together يعني تلم نفسها وتظبط أمورها." },
 { tag: "U3_V", qNum: 3, question: "03 I hate getting told ________ in front of people. It's so embarrassing.", options: ["A) off", "B) on", "C) out", "D) up"], correct: 0, exp: "told off يعني حد يزعقلك قدام الناس." },
 { tag: "U3_V", qNum: 4, question: "04 I'm afraid you got the wrong end of the ________. We don't want to buy the house, we want to sell it.", options: ["A) fire", "B) stick", "C) line", "D) rope"], correct: 1, exp: "wrong end of the stick يعني فهمت غلط." },
